@@ -1,0 +1,5 @@
+{
+  "name": "MAYDAY Pest Control",
+  "description": "Premium, high-end pest control services with guaranteed results. Modern, professional, and reliable.",
+  "requestFramePermissions": ["microphone"]
+}
